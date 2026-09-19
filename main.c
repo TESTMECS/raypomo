@@ -493,7 +493,7 @@ void pomodoro() {
     last_time = current_time;
   }
 
-  Sound fx = LoadSound(AUDIO_SOUND_FILE_NAME);
+  // Sound fx = LoadSound(AUDIO_SOUND_FILE_NAME);
 
   BeginDrawing();
   ClearBackground(BG_COLOR);
@@ -510,7 +510,7 @@ void pomodoro() {
                 "#133#")) {
     switch (P.pomodoro_state) {
     case POMO_RUNNING: {
-      PlaySound(fx);
+      // PlaySound(fx);
       if (P.lapC < 3) { //! Increment laps
         P.lapC++;
         P.countdown = P.smallest;
@@ -529,7 +529,7 @@ void pomodoro() {
     }
     case POMO_SHORT_REST:
     case POMO_LONG_REST: {
-      PlaySound(fx);
+      // PlaySound(fx);
       //! Reset countdown
       P.countdown = P.peice;
       P.pomodoro_state = POMO_RUNNING;

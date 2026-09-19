@@ -1,7 +1,7 @@
 default:
 	@just --list
 
-ray_lib_path := "/nix/store/lp7anw24jqsgyha19byxmb45833wxg15-raylib-5.5"
+ray_lib_path := "/nix/store/c1myviq71nj0c2gfhzqkga0sd1sdq3sp-raylib-5.5"
 ray_gui_path := "/nix/store/jm9g8vxqxck5r85hz364i6zn2pf63vff-raygui"
 
 alias b := build
